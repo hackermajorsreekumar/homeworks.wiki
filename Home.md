@@ -1,7 +1,7 @@
 ```
 Author: hackermajorsreekumar
 Branch: homework_2
-Commit: 6457f4591a1be6bfe195fdf622c9ce0db26aac74
+Commit: d3d8713c86758bf1b893269e980753306731eb30
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -11,18 +11,19 @@ Commit: 6457f4591a1be6bfe195fdf622c9ce0db26aac74
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
-|  |  | Fortune telling checks out for you in spring | ❌ |
+|  |  | Fortune telling checks out for you in spring | ✅ |
+|  |  | Fortune telling checks out for me in autumn | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo You spring fearless clever | ./fortune_teller
+echo I autumn fearless clever | ./fortune_teller
 ```
 
 **`Output mismatch`**
@@ -31,34 +32,27 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -1,9 +1,9 @@
+@@ -6,4 +6,4 @@
 
- Welcome to the fortune teller program!
--
- Please enter your name:
- Please enter the time of year when you were born:
- (pick from 'spring', 'summer', 'autumn', 'winter')
--Please enter an adjective:Please enter another adjective:
-+Please enter an adjective:
-+Please enter another adjective:
-+
+ Please enter another adjective:
+ 
  Here is your description:
--
- You, the clever STL guru that eats UB for breakfast
+-I, the clever coding beast that eats UB for breakfast
++I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-
 Please enter your name:
 Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
-Please enter an adjective:Please enter another adjective:
-Here is your description:
+Please enter an adjective:
+Please enter another adjective:
 
-You, the clever STL guru that eats UB for breakfast
+Here is your description:
+I, the clever coding beast that eats UB for breakfast
 
 ```
 
