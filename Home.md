@@ -1,7 +1,7 @@
 ```
 Author: hackermajorsreekumar
 Branch: homework03
-Commit: e1f7a0647ebedb6ae3356f78abcbcff64cc35861
+Commit: 1b86ccb252c558684b91b24901418bc22f963e2f
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -52,7 +52,6 @@ Please provide the smallest number:
 Please provide the largest number:
 I've generated a number. Try to guess it!
 Please provide the next guess:	You've done it! You guessed the number 1 in 1 guesses!
-
 ```
 
 
