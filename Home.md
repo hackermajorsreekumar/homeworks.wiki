@@ -1,7 +1,7 @@
 ```
 Author: hackermajorsreekumar
 Branch: homework03
-Commit: 5610aff2becf9c2b89da9f9c86631659c6a376db
+Commit: 62d0acf52023e516659084a2ead7476bc4a82501
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -14,51 +14,7 @@ Commit: 5610aff2becf9c2b89da9f9c86631659c6a376db
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build binary | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo 1 1 1 | ./guessing_game
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -3,4 +3,4 @@
-
- Please provide the smallest number:
- Please provide the largest number:
- I've generated a number. Try to guess it!
--Please provide the next guess:	You've done it! You guessed the number 1 in 1 guesses!
-+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
-
-```
-
-**`stdout`**
-```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number:
-Please provide the largest number:
-I've generated a number. Try to guess it!
-Please provide the next guess:	You've done it! You guessed the number 1 in 1 guesses!
-
-```
-
-
---------
-
-</details>
-
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
